@@ -1,0 +1,10 @@
+C:\Users\Дом\source\repos\BookStore\BookStore\bin\Debug\BookStore.exe.config
+C:\Users\Дом\source\repos\BookStore\BookStore\bin\Debug\BookStore.exe
+C:\Users\Дом\source\repos\BookStore\BookStore\bin\Debug\BookStore.pdb
+C:\Users\Дом\source\repos\BookStore\BookStore\obj\Debug\BookStore.csproj.AssemblyReference.cache
+C:\Users\Дом\source\repos\BookStore\BookStore\obj\Debug\BookStore.Form1.resources
+C:\Users\Дом\source\repos\BookStore\BookStore\obj\Debug\BookStore.Properties.Resources.resources
+C:\Users\Дом\source\repos\BookStore\BookStore\obj\Debug\BookStore.csproj.GenerateResource.cache
+C:\Users\Дом\source\repos\BookStore\BookStore\obj\Debug\BookStore.csproj.CoreCompileInputs.cache
+C:\Users\Дом\source\repos\BookStore\BookStore\obj\Debug\BookStore.exe
+C:\Users\Дом\source\repos\BookStore\BookStore\obj\Debug\BookStore.pdb
